@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cumpleaños Leonardo González</title>
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <div class="particles"></div>
+    <div id="introScreen" class="intro-screen">
+      <div class="intro-content">
+        <h1 class="intro-title">Leonardo González</h1>
+        <p>Toca para comenzar la invitación ⚽</p>
+      </div>
+    </div>
+    <div class="slider">
+      <section class="slide hero-princesa">
+        <img src="assets/img/castillo.png" class="castillo" />
+        <div class="hero-texto">
+          <h2 class="subtitulo">¡Te invito a mi cumpleaños!</h2>
+          <h1 class="nombre-princesa">Leonardo González</h1>
+          <div class="cumple-linea">
+            <span class="linea"></span>
+            <span class="cumple-texto">Cumple</span>
+            <span class="numero">15</span>
+            <span class="anitos">Años</span>
+            <span class="linea"></span>
+          </div>
+          <div class="contador-regresivo">
+            <div class="tiempo">
+              <span id="dias">00</span>
+              <p>Días</p>
+            </div>
+            <div class="tiempo">
+              <span id="horas">00</span>
+              <p>Horas</p>
+            </div>
+            <div class="tiempo">
+              <span id="minutos">00</span>
+              <p>Min</p>
+            </div>
+            <div class="tiempo">
+              <span id="segundos">00</span>
+              <p>Seg</p>
+            </div>
+          </div>
+        </div>
+        <div class="princesas">
+          <img src="assets/img/aurora.png" class="princesa p1" />
+          <img src="assets/img/ariel.png" class="princesa p2" />
+          <img src="assets/img/bella.png" class="princesa p3" />
+          <img src="assets/img/tiana.png" class="princesa p4" />
+          <img src="assets/img/cenicienta.png" class="princesa p5" />
+        </div>
+      </section>
+
+      <section class="slide ceremonia">
+        <h2>Lugar</h2>
+        <div class="marco-espejo">
+          <img src="assets/img/espejo.png" class="espejo" />
+
+          <div class="contenido-ceremonia">
+            <div class="bloque">
+              <h3>Recepción</h3>
+              <p>2:00 PM</p>
+              <p>
+                <span>Circuito del Viento 81,</span><br />
+                <span>Palma Real</span><br />
+                <span>27023 Torreón, Coah.</span>
+              </p>
+              <a
+                class="btn"
+                target="_blank"
+                href="https://maps.app.goo.gl/9k1LaxGxEoAKK8vP7"
+              >
+                Ver ubicación
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <img src="assets/img/rapunzel.png" class="decoracion izquierda" />
+        <img src="assets/img/jazmin.png" class="decoracion derecha" />
+      </section>
+
+      <section class="slide">
+        <h2>Momentos especiales</h2>
+        <div class="galeria">
+          <img src="assets/img/foto1.jpg" />
+          <img src="assets/img/foto2.jpg" />
+          <img src="assets/img/foto3.jpg" />
+          <img src="assets/img/foto4.jpg" />
+          <img src="assets/img/foto5.jpg" />
+          <img src="assets/img/foto6.jpg" />
+        </div>
+      </section>
+
+      <section class="slide confirmacion">
+        <div class="contenido-final">
+          <h2>Estás invitado</h2>
+          <p class="fecha-final">Sábado 18 de abril 2026<br /></p>
+          <p>La fiesta está por comenzar y tú eres parte importante.</p>
+
+          <p>Confirma tu asistencia y ven a celebrar conmigo este gran día.</p>
+
+          <a class="btn" target="_blank" id="waLink"> Confirmar asistencia </a>
+
+          <img src="assets/img/libro.png" class="libro" />
+
+          <!-- Créditos -->
+          <div class="creditos">
+            <p>
+              Diseñado con amor por
+              <a href="https://shiny-maker.com/" target="_blank" class="marca">
+                Shiny Maker ✨
+              </a>
+            </p>
+
+            <div class="redes">
+              <a
+                href="https://www.instagram.com/shinymakerstudio/"
+                target="_blank"
+              >
+                <img src="assets/img/ig.png" alt="Instagram" />
+              </a>
+
+              <a
+                href="https://www.facebook.com/profile.php?id=61587591115184"
+                target="_blank"
+              >
+                <img src="assets/img/fb.png" alt="Facebook" />
+              </a>
+
+              <a
+                href="https://wa.me/522212576641?text=Hola,%20quiero%20información%20sobre%20invitaciones%20digitales%20"
+                target="_blank"
+              >
+                <img src="assets/img/wh.png" alt="WhatsApp" />
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Princesa lateral -->
+        <img src="assets/img/blancanieves.png" class="princesa-lateral" />
+      </section>
+    </div>
+
+    <div class="nav">
+      <button id="prev">←</button>
+      <span id="indicator">1 / 4</span>
+      <button id="next">→</button>
+    </div>
+
+    <audio id="bgMusic" loop preload="auto" playsinline>
+      <source src="assets/audio/musica.mp3" type="audio/mpeg" />
+    </audio>
+
+    <button id="musicBtn" class="music-btn">
+      <img id="musicIcon" src="assets/img/play.svg" alt="music" />
+    </button>
+    <div class="lightbox" id="lightbox">
+      <button class="lb-arrow lb-prev" id="lbPrev" aria-label="Anterior">
+        ‹
+      </button>
+
+      <span class="cerrar" id="cerrar">&times;</span>
+      <img class="lightbox-img" id="lightbox-img" alt="Foto" />
+
+      <button class="lb-arrow lb-next" id="lbNext" aria-label="Siguiente">
+        ›
+      </button>
+    </div>
+    <script src="assets/js/script.js?v=2"></script>
+  </body>
+</html>
