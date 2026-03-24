@@ -567,18 +567,13 @@ button:active {
   }
 }
 
-.ceremonia h2 {
-  font-size: 32px;
-  letter-spacing: 4px;
-}
-
 .contenido-ceremonia h2 {
   font-size: 16px;
   letter-spacing: 2px;
 }
 
 .contenido-ceremonia h3 {
-  font-size: 20px;
+  font-size: 18px;
 }
 
 .contenido-ceremonia p {
@@ -900,8 +895,8 @@ button:active {
   }
 
   .marco-espejo {
-    width: 140vw;
-    max-width: 600px;
+    width: 220vw;
+    max-width: 700px;
   }
 
   .contenido-ceremonia {
@@ -913,7 +908,7 @@ button:active {
   }
 
   .contenido-ceremonia h3 {
-    font-size: 18px;
+    font-size: 16px;
   }
 
   .contenido-ceremonia p {
