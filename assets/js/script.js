@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   // WhatsApp link dinámico
-  const waNumber = "522461700983";
+  const waNumber = "528711168068";
   const waMessage = "Hola, confirmo mi asistencia al cumpleaños de Leonardo González. Nos vemos para celebrar.";
   
   document.getElementById("waLink").href =
