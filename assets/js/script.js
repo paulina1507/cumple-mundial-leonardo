@@ -24,8 +24,8 @@ document.addEventListener("DOMContentLoaded", () => {
   };
 
   // WhatsApp link dinámico
-  const waNumber = "528711168068";
-  const waMessage = "Hola, confirmo mi asistencia al cumpleaños de Leonardo González. Nos vemos para celebrar.";
+  const waNumber = "522212576641";
+  const waMessage = "Hola, quiero información sobre invitaciones digitales";
   
   document.getElementById("waLink").href =
     `https://wa.me/${waNumber}?text=${encodeURIComponent(waMessage)}`;
@@ -160,7 +160,7 @@ lightbox.addEventListener("touchend", (e) => {
 
 });
 
-  const fechaEvento = new Date(2026, 3, 18, 14, 0, 0).getTime();
+  const fechaEvento = new Date("2026-07-12T15:00:00");
   // Año, Mes (0=Enero, 3=Abril), Día, Hora en formato 24h
 
   const contador = setInterval(function() {
